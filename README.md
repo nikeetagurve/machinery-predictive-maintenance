@@ -35,19 +35,13 @@ The interactive dashboard allows users to:
 
 ### 📸 Dashboard Preview
 
-<!-- Add dashboard screenshots here after deployment is verified. -->
-
-![Machinery Predictive Maintenance Dashboard](docs/images/streamlit-dashboard.png)
-
-### ⚠️ Disclaimer
-
-This dashboard is an educational prototype based on the NASA C-MAPSS turbofan engine dataset. Predictions indicate potential failure within the next 24 operational cycles and should not be treated as validated industrial maintenance recommendations.
-
-## Application Screenshots
 <img width="1400" height="736" alt="Screenshot 2026-12-29 at 2 16 13 PM" src="https://github.com/user-attachments/assets/3127ae64-9cdc-46b7-a922-c52b32009955" />
 
 <img width="1393" height="721" alt="Screenshot 2026-12-29 at 2 21 31 PM" src="https://github.com/user-attachments/assets/2c744226-36a1-4256-8b46-ae8d564186c0" />
 
+### ⚠️ Disclaimer
+
+This dashboard is an educational prototype based on the NASA C-MAPSS turbofan engine dataset. Predictions indicate potential failure within the next 24 operational cycles and should not be treated as validated industrial maintenance recommendations.
 
 ## Contents
 
