@@ -39,6 +39,12 @@ The interactive dashboard allows users to:
 
 <img width="1393" height="721" alt="Screenshot 2026-12-29 at 2 21 31 PM" src="https://github.com/user-attachments/assets/2c744226-36a1-4256-8b46-ae8d564186c0" />
 
+<img width="1382" height="725" alt="Screenshot 2026-12-29 at 2 29 41 PM" src="https://github.com/user-attachments/assets/61528642-fdf1-4459-b2c2-5170c1163d41" />
+<img width="1387" height="730" alt="Screenshot 2026-12-29 at 2 29 53 PM" src="https://github.com/user-attachments/assets/18bda45c-7cb9-48bf-a3ed-90ec16a900ca" />
+<img width="1372" height="719" alt="Screenshot 2026-12-29 at 2 30 19 PM" src="https://github.com/user-attachments/assets/fabd4250-9b89-4ae6-a9b6-44e620b68071" />
+<img width="1383" height="723" alt="Screenshot 2026-12-29 at 2 30 08 PM" src="https://github.com/user-attachments/assets/b134feef-ae54-44bc-9926-59a9bd2cc8f1" />
+
+
 ### ⚠️ Disclaimer
 
 This dashboard is an educational prototype based on the NASA C-MAPSS turbofan engine dataset. Predictions indicate potential failure within the next 24 operational cycles and should not be treated as validated industrial maintenance recommendations.
