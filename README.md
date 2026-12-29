@@ -7,6 +7,48 @@ within the next **24 operational cycles**, so that maintenance can be planned be
 > The reserved test split has not been used, so there is no final, unbiased performance estimate yet.
 > A "cycle" is not an hour: nothing here supports a claim of 24 hours of warning.
 
+## 🚀 Live Interactive Dashboard
+
+Explore the deployed **Machinery Predictive Maintenance Dashboard**, built using Streamlit and powered by a GRU-based deep learning model.
+
+### 🔗 [Launch Live Streamlit Dashboard](https://machinery-predictive-maintenance.streamlit.app)
+
+The interactive dashboard allows users to:
+
+- Upload machinery sensor data in CSV format.
+- Explore predictive maintenance results.
+- Visualize failure probabilities across operational cycles.
+- Identify potential machinery failures in advance.
+- Download prediction results.
+- Experiment with synthetic sensor data using the built-in demonstration.
+
+### 🛠️ Technologies Used
+
+- Python
+- PyTorch
+- GRU (Gated Recurrent Unit)
+- Scikit-learn
+- Pandas & NumPy
+- Streamlit
+- Plotly
+- NASA C-MAPSS Dataset
+
+### 📸 Dashboard Preview
+
+<!-- Add dashboard screenshots here after deployment is verified. -->
+
+![Machinery Predictive Maintenance Dashboard](docs/images/streamlit-dashboard.png)
+
+### ⚠️ Disclaimer
+
+This dashboard is an educational prototype based on the NASA C-MAPSS turbofan engine dataset. Predictions indicate potential failure within the next 24 operational cycles and should not be treated as validated industrial maintenance recommendations.
+
+## Application Screenshots
+<img width="1400" height="736" alt="Screenshot 2026-12-29 at 2 16 13 PM" src="https://github.com/user-attachments/assets/3127ae64-9cdc-46b7-a922-c52b32009955" />
+
+<img width="1393" height="721" alt="Screenshot 2026-12-29 at 2 21 31 PM" src="https://github.com/user-attachments/assets/2c744226-36a1-4256-8b46-ae8d564186c0" />
+
+
 ## Contents
 
 1. [Problem](#1-problem)
